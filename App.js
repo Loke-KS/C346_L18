@@ -15,8 +15,12 @@ const styles = StyleSheet.create({
         margin :10,
         borderWidth:2,
         borderRadius:10,
+    },
+    headerStyle: {
+        borderWidth: 1,
+        fontWeight: "bold",
+        textAlign: "center",
     }
-
 })
 
 let originalData = [];
@@ -72,10 +76,10 @@ const App = () => {
                 renderItem={renderItem}
                 ListHeaderComponent={() => (
                     <View style={{ flexDirection: "row" }}>
-                        <Text style={{ borderWidth: 1, marginLeft: 5, width: 120, fontWeight: "bold", textAlign: "center" }}>Picture</Text>
-                        <Text style={{ borderWidth: 1, width: 115, fontWeight: "bold", textAlign: "center" }}>Name</Text>
-                        <Text style={{ borderWidth: 1, width: 100, fontWeight: "bold", textAlign: "center" }}>Price</Text>
-                        <Text style={{ borderWidth: 1, width: 66, fontWeight: "bold", textAlign: "center" }}>Quantity</Text>
+                        <Text style={[styles.headerStyle, {marginLeft: 5, width: 120}]}>Picture</Text>
+                        <Text style={[styles.headerStyle, {width: 115}]}>Name</Text>
+                        <Text style={[styles.headerStyle, {width: 100}]}>Price</Text>
+                        <Text style={[styles.headerStyle, {width: 66}]}>Quantity</Text>
                     </View>
                 )}
             />
